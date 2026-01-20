@@ -21,9 +21,6 @@
 - **Company Management System**  
   Backend-focused system built using **ASP.NET** and **MSSQL** for a real-world company environment.
 
-- **Learnify**  
-  Educational project for learning and practicing software development concepts.
-
 - **Learnify Platform**  
   Team-based educational platform project.  
   My role focused on backend concepts, system design, and collaboration.  
