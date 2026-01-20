@@ -24,6 +24,12 @@
 - **Learnify**  
   Educational project for learning and practicing software development concepts.
 
+- **Learnify Platform**  
+  Team-based educational platform project.  
+  My role focused on backend concepts, system design, and collaboration.  
+  🔗 Project repository: https://github.com/M-Pasa/Learnify-Platform  
+  🔒 Source code private by team decision
+  
 ---
 
 ## 🎯 Current Focus
