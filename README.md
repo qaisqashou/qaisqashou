@@ -1,4 +1,4 @@
-# Hi, I'm Qais Qashou 👋
+# Hi, I'm Qais Qashou 
 
 🎓 **Computer Engineering Student (4th Year)** at Gebze Technical University  
 🌍 Based in Jordan / Turkey  
