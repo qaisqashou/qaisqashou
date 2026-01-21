@@ -24,7 +24,7 @@
 - **Learnify Platform**  
   Team-based educational platform project.  
   My role focused on backend concepts, system design, and collaboration.  
-  🔗 Project repository: https://github.com/M-Pasa/Learnify-Platform  
+  🔗 Project repository: https://github.com/qaisqashou/Learnify-Platform  
   🔒 Source code private by team decision
   
 ---
